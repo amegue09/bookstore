@@ -23,7 +23,8 @@
     "db:migrate": "node --env-file=.env --import tsx backend/db/migrate.ts",
     "db:migrate:down": "node --env-file=.env --import tsx backend/db/migrate.ts down",
     "db:types": "kysely-codegen --dialect=postgres --env-file=.env --out-file=backend/db/generated.ts",
-    "db:seed": "node --env-file=.env --import tsx backend/db/seed.ts"
+    "db:seed": "node --env-file=.env --import tsx backend/src/seed.ts",
+    "db:reset-seed": "node --env-file=.env --import tsx backend/src/reset-seed.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
