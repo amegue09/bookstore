@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --color-cream: #F5EBDD;
+  --color-terracotta: #A64B32;
+  --color-burgundy: #773C35;
+  --color-caramel: #A87945;
+  --color-forest: #394334;
+  --color-espresso: #49362B;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    @apply bg-cream text-espresso font-body;
+  }
+  h1, h2, h3 {
+    @apply font-heading;
+  }
+}
