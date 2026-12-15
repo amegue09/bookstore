@@ -2,7 +2,7 @@ import { FileMigrationProvider, Migrator } from 'kysely/migration'
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { createDb } from './config.js'
+import { createDb } from '../src/config.js'
 
 const db = createDb()
 const migrationFolder = path.join(
